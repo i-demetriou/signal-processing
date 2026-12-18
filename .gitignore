@@ -1,0 +1,30 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+dist/
+build/
+*.egg-info/
+
+# Lab outputs (regenerate with `make labs`)
+labs/*/out/
+
+# IQ recordings are large: keep them out of git, keep the folder
+captures/*
+!captures/README.md
+
+# Common raw IQ / audio formats anywhere
+*.cfile
+*.cf32
+*.cs16
+*.cu8
+*.sigmf-data
+*.wav
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
