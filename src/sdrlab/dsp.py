@@ -14,6 +14,24 @@ def db(x: Array | float, power: bool = True) -> Array:
     return (10 if power else 20) * np.log10(x)
 
 
+def power_dbfs(x: Array) -> float:
+    """Mean power relative to full scale: a complex tone with |x| = 1 reads 0 dBFS."""
+    return float(db(np.mean(np.abs(x) ** 2)))
+
+
+def band_power_dbfs(x: Array, fs: float, f_lo: float, f_hi: float) -> float:
+    """Power between f_lo and f_hi (Hz, relative to the tuned centre), in dBFS.
+
+    The software equivalent of a spectrum analyser's channel-power measurement:
+    compare it with the analyser's dBm reading to calibrate the SDR (dBFS -> dBm).
+    """
+    n = len(x)
+    w = np.hanning(n)
+    spec = np.abs(np.fft.fft(x * w)) ** 2 / (n * np.sum(w**2))
+    f = np.fft.fftfreq(n, 1 / fs)
+    return float(db(np.sum(spec[(f >= f_lo) & (f <= f_hi)])))
+
+
 def psd(x: Array, fs: float, nfft: int = 1024) -> tuple[Array, Array]:
     """Two-sided Welch power spectral density, frequencies centred on 0 Hz.
 

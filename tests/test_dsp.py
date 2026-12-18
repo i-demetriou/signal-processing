@@ -57,3 +57,14 @@ def test_qpsk_ber_matches_theory():
     measured = dsp.ber(bits, signals.psk_demap(rx, 4))
     theory = 0.5 * erfc(np.sqrt(10 ** (ebn0_db / 10)))
     assert measured == pytest.approx(theory, rel=0.1)
+
+
+def test_power_dbfs_and_band_power():
+    fs = 1e6
+    rng = np.random.default_rng(4)
+    t = signals.tone(100e3, fs, 1 << 16, amp=10 ** (-10 / 20))  # -10 dBFS tone
+    assert dsp.power_dbfs(t) == pytest.approx(-10.0, abs=0.01)
+    x = t + signals.tone(-300e3, fs, len(t), amp=10 ** (-20 / 20))  # -20 dBFS elsewhere
+    x = signals.awgn(x, 40, rng)
+    assert dsp.band_power_dbfs(x, fs, 90e3, 110e3) == pytest.approx(-10.0, abs=0.1)
+    assert dsp.band_power_dbfs(x, fs, -310e3, -290e3) == pytest.approx(-20.0, abs=0.1)
