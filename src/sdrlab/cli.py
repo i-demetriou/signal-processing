@@ -34,7 +34,7 @@ def main(argv: list[str] | None = None) -> int:
         print("CLI tools:")
         for name, path in available_tools().items():
             print(f"  {name:20s} {path or '-- not found'}")
-        print("Missing pieces? `make sys-deps` lists the Arch packages.")
+        print("Missing pieces? `make sys-deps` installs them (Arch or Debian/Ubuntu).")
         return 0
 
     if a.cmd == "probe":

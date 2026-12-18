@@ -58,7 +58,7 @@ Moving lab 06's PSS correlator into hardware is a natural follow-on project.
 ## Mode A: Pluto / libiio
 
 ```bash
-sudo pacman -S libiio
+./deps.sh                            # installs libiio (+ tools) on Arch or Debian/Ubuntu
 uv sync --extra iio                  # pyadi-iio into the venv
 iio_info -s                          # find the board (usb: or ip:)
 iio_attr -u ip:<board-ip> -d         # list devices
@@ -69,7 +69,7 @@ Default IP depends on the firmware (Pluto firmware uses `192.168.2.1` over
 USB-Ethernet; MicroPhase Ethernet images often use `192.168.1.10`). Check the
 board's docs and write the actual value here: `ip: __________`.
 
-SoapySDR route: `soapyplutosdr` (AUR), then `--backend soapy --args driver=plutosdr,uri=ip:<board-ip>`.
+SoapySDR route: `soapyplutosdr` (Arch) / `soapysdr-module-plutosdr` (Debian), installed by `./deps.sh`, then `--backend soapy --args driver=plutosdr,uri=ip:<board-ip>`.
 
 ## Mode B: UHD
 

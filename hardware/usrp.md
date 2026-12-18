@@ -1,6 +1,7 @@
 # USRP (Ettus Research / NI)
 
-Driver: **UHD** (`sudo pacman -S libuhd`, then `sudo uhd_images_downloader`).
+Driver: **UHD**. `./deps.sh` (or `make sys-deps`) installs it and fetches the FPGA/firmware images
+(Arch: `libuhd python-uhd`; Debian/Ubuntu: `uhd-host python3-uhd`).
 Python bindings are part of the system package; `make init` makes them
 visible in the venv. Check with `make check-bindings`.
 
@@ -33,7 +34,7 @@ uhd_fft -f 100e6 -s 4e6 -g 30    # live spectrum (GUI, from gnuradio)
 python -m sdrlab capture --backend uhd --freq 1090e6 --rate 2e6 --seconds 10 -o captures/adsb
 ```
 
-Example paths differ by distribution: `pacman -Ql libuhd | grep examples`.
+Example paths differ by distribution: `pacman -Ql libuhd | grep examples` (Arch) or `dpkg -L uhd-host | grep examples` (Debian/Ubuntu).
 
 ## Networked models (N2xx / X3xx / N3xx)
 
@@ -47,5 +48,5 @@ Example paths differ by distribution: `pacman -Ql libuhd | grep examples`.
 - Overflows (`O` on the console) mean the host is too slow: lower the rate, use `--type short`, close the browser, or set the CPU governor to performance.
 - The AD936x has a strong **DC spike/LO leakage** at the centre: tune a few hundred kHz off and shift in software.
 - For LTE/NR, frequency accuracy matters: use a **GPSDO** or an external 10 MHz/PPS reference (`clock_source=external`).
-- Permission errors on USB: check the UHD udev rules are installed (`pacman -Ql libuhd | grep udev`) and re-plug.
+- Permission errors on USB: check the UHD udev rules are installed (`pacman -Ql libuhd | grep udev` or `dpkg -L uhd-host | grep udev`) and re-plug.
 - **Transmit only into a cabled, attenuated setup.** See [`docs/legal.md`](../docs/legal.md).

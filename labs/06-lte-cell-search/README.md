@@ -27,7 +27,7 @@ engineering/field-test screen (EARFCN → frequency: ShareTechnote has a
 calculator):
 
 ```bash
-# srsRAN 4G (AUR: srsran). Example names vary by version; look in lib/examples.
+# srsRAN 4G: build from source (github.com/srsran/srsRAN_4G). Example names vary by version; look in lib/examples.
 cell_search -b 3          # scan band 3, prints cell ID, PRBs, frequency
 ```
 

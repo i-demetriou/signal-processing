@@ -25,7 +25,8 @@ from system packages, which is why `make init` builds the venv on
 `/usr/bin/python3` with `--system-site-packages`:
 
 ```bash
-make sys-deps          # prints the pacman/AUR packages to install
+make sys-deps-check    # show the system packages deps.sh would install
+make sys-deps          # install them (./deps.sh: Arch official repos or Debian/Ubuntu)
 make init              # re-run after installing them
 make check-bindings    # what's importable / on PATH
 make probe             # list attached radios

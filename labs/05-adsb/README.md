@@ -15,10 +15,12 @@ python -m sdrlab capture --backend uhd --freq 1090e6 --rate 2e6 --seconds 10 --g
 make lab L=05 ARGS="--file captures/adsb.sigmf-data"
 ```
 
-Compare with the reference decoder (AUR `dump1090-fa` or `readsb`):
+Compare with the reference decoder `readsb`. `./deps.sh` installs it on
+Debian/Ubuntu; it isn't in Arch's official repos. It drives an RTL-SDR, not
+the USRP, so run it on a second dongle alongside your own decoder:
 
 ```bash
-dump1090-fa --device-type soapy --device driver=uhd --interactive
+readsb --device-type rtlsdr --interactive
 ```
 
 ## Antenna

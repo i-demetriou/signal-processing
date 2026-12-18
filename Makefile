@@ -78,13 +78,12 @@ probe: ## Look for attached radios (UHD, SoapySDR, IIO)
 	@$(UV) run python -m sdrlab probe
 
 .PHONY: sys-deps
-sys-deps: ## Print the Arch packages needed for hardware work (does not install)
-	@echo "Official repos:"
-	@echo "  sudo pacman -S --needed libuhd soapysdr soapyuhd libiio gnuradio gnuradio-companion gqrx wireshark-qt"
-	@echo "  sudo uhd_images_downloader    # USRP FPGA/firmware images"
-	@echo "AUR (yay -S ...):"
-	@echo "  sdrpp-git inspectrum urh dump1090-fa gr-gsm-git srsran open5gs"
-	@echo "Then re-run: make init"
+sys-deps: ## Install hardware system packages (Arch or Debian/Ubuntu; uses sudo)
+	./deps.sh
+
+.PHONY: sys-deps-check
+sys-deps-check: ## Show which system packages would be installed (changes nothing)
+	./deps.sh --dry-run
 
 .PHONY: clean
 clean: ## Remove lab outputs and caches (keeps captures and venv)
