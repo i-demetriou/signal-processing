@@ -24,6 +24,9 @@ captures/*
 *.sigmf-data
 *.wav
 
+# Local-only notes (confidential hardware details, credentials): *.local.md
+*.local.md
+
 # Editors / OS
 .vscode/
 .idea/
