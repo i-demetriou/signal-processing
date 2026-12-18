@@ -38,6 +38,7 @@ IQ imbalance, UHD / SoapySDR / libiio driver stacks.
 
 - Labs: [02 AM/FM](../labs/02-analog-modulation/) (real broadcast FM → WAV), airband AM, [05 ADS-B](../labs/05-adsb/)
 - Hardware: [`hardware/usrp.md`](../hardware/usrp.md), [`hardware/antsdr.md`](../hardware/antsdr.md)
+- **FieldFox** ([`hardware/fieldfox.md`](../hardware/fieldfox.md)): learn the spectrum analyser (RBW, reference level, markers, channel power). Check what the SDR shows against it (R1) and calibrate SDR dBFS to dBm (R2)
 - Tools: gqrx / SDR++, inspectrum, GNU Radio Companion, `uhd_fft`
 - Watch: **Great Scott Gadgets *SDR with HackRF*** lessons (Michael Ossmann): the concepts apply to any SDR; W2AEW videos on RF measurement
 - Read: *Software-Defined Radio for Engineers* (Collins, Getz, Pu, Wyglinski, Analog Devices, free PDF; written around the AD9361/Pluto, same chip as B210/ANTSDR) ch. 1–5; Ettus Knowledge Base "Getting started" app notes
@@ -49,6 +50,7 @@ BPSK/QPSK/QAM/FSK/GMSK, BER vs Eb/N0, synchronisation (carrier, timing,
 frame), channel coding basics (convolutional, CRC, LDPC/polar overview).
 
 - Labs: [03 Digital modulation](../labs/03-digital-modulation/), cabled TX/RX loopback in GNU Radio
+- FieldFox: measure cable/attenuator loss (R3), then your QPSK transmitter's power, occupied bandwidth, spurs and ACPR (R4)
 - Course: **MIT 6.02 *Introduction to EECS II: Digital Communication Systems*** (OCW), then **MIT 6.450 *Principles of Digital Communications I*** (Gallager)
 - Watch: **Iain Explains Signals, Systems, and Digital Comms** (YouTube): short, clear explanations of exactly these topics
 - Read: PySDR "Synchronization", "Pulse Shaping"; Johnson, Sethares & Klein, *Software Receiver Design*; Proakis & Salehi, *Digital Communications* (reference)
@@ -60,6 +62,7 @@ frame), channel coding basics (convolutional, CRC, LDPC/polar overview).
 
 - Exam: **CEPT HAREC** (in Cyprus, coordinated with the regulator; **CARS**, the Cyprus Amateur Radio Society, runs courses and exam guidance)
 - Practice: APRS RX on 144.800 MHz with `direwolf`; listen to local 2 m / 70 cm repeaters; after licensing, TX from GNU Radio through a proper filter/amp chain
+- FieldFox: build and tune 2 m / 70 cm antennas for low VSWR (R5); verify harmonics and spurious emissions of any TX chain before going on air (R4)
 - Read: *ARRL Handbook*, *ARRL Antenna Book*; the CEPT T/R 61-02 HAREC syllabus
 - Watch: *Ham Radio Crash Course* (YouTube)
 
@@ -95,6 +98,7 @@ Open5GS components, scheduling, real-time constraints, timing (10 MHz/PPS, GPSDO
 
 - Lab: [08 Own 2G/LTE/5G network](../labs/08-own-lte-5g-network/): ZMQ first, then cabled USRPs, then shielded box + phone
 - Hardware: [`hardware/octasic.md`](../hardware/octasic.md) (Osmocom 2G), [`hardware/t2k.md`](../hardware/t2k.md) (small-cell SoC against Open5GS)
+- FieldFox: verify eNB/gNB and T2K output power and spectrum, and the loss of the RF path to the UE, before connecting a phone (R3, R4)
 - Docs: srsRAN 4G & srsRAN Project docs (docs.srsran.com), OpenAirInterface (gitlab.eurecom.fr/oai), Open5GS (open5gs.org), Osmocom user manuals
 - Watch: srsRAN and OAI tutorial sessions (GRCon, OAI workshops) on YouTube
 
@@ -112,6 +116,7 @@ Open5GS components, scheduling, real-time constraints, timing (10 MHz/PPS, GPSDO
 | [Fundamentals of Wireless Communication](https://web.stanford.edu/~dntse/wireless_book.html) (Tse & Viswanath) | Wireless theory, rigorous but readable |
 | [The 1090 Megahertz Riddle](https://mode-s.org/1090mhz/) (Junzi Sun) | Complete ADS-B / Mode S decoding guide |
 | [GNU Radio tutorials](https://wiki.gnuradio.org/index.php/Tutorials) | Official GRC/Python block tutorials |
+| Keysight *Spectrum Analysis Basics* (AN 150) and *Network Analyzer Basics* | How the FieldFox's SA and VNA modes work: RBW, detectors, S-parameters, calibration |
 | [ShareTechnote](https://www.sharetechnote.com) | LTE/NR explained with diagrams and real logs |
 | [Ettus Knowledge Base](https://kb.ettus.com) | USRP setup, app notes (LTE/OAI/srsRAN on USRP) |
 | [Analog Devices Wiki](https://wiki.analog.com) | AD936x, libiio, Pluto firmware (ANTSDR) |

@@ -20,3 +20,11 @@ Connect USRP TX → **30–40 dB attenuator** → RX (or ANTSDR TX → RX).
 In GNU Radio Companion: Random Source → Constellation Modulator (QPSK) →
 UHD Sink, and UHD Source → Symbol Sync → Costas Loop → Constellation Sink.
 See `docs/legal.md` before you remove the cable.
+
+## With the FieldFox
+
+Measure the loss of your cables and attenuators first ([R3](../../hardware/fieldfox.md#r3-measure-the-loss-of-cables-and-attenuators-source--sa-or-na-s21)).
+Then put the cabled QPSK transmitter into the FieldFox through ≥ 30 dB of
+attenuation ([R4](../../hardware/fieldfox.md#r4-check-what-your-sdr-transmits-sa-mode-labs-03-and-08-before-any-real-use)):
+build a TX gain → dBm table, measure occupied bandwidth for each roll-off β,
+and find the LO leakage, IQ image and harmonics.

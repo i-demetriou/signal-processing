@@ -3,7 +3,7 @@
 Hands-on SDR and radio signal processing labs: from complex IQ samples to
 decoding aircraft and finding LTE cells, and on to running your own
 cellular network. Built for the lab's **USRP**, **ANTSDR**, **Octasic** and
-**T2K** hardware on Linux.
+**T2K** hardware on Linux, with a **Keysight FieldFox** as the reference instrument.
 
 ## Quick start
 
@@ -40,7 +40,7 @@ uv sync --extra iio    # pyadi-iio for Pluto-mode ANTSDR
 | [`docs/roadmap.md`](docs/roadmap.md) | **Study plan** (phases, weeks) and resources: books, sites, YouTube, MIT OCW |
 | [`labs/`](labs/) | Numbered labs 00–08: IQ → filters → AM/FM → QPSK → OFDM → ADS-B → LTE → GSM → own network |
 | [`src/sdrlab/`](src/sdrlab/) | Small DSP library used by the labs (signals, dsp, iqfile/SigMF, adsb, lte, radio backends) |
-| [`hardware/`](hardware/) | Per-device notes: USRP, ANTSDR, Octasic, T2K |
+| [`hardware/`](hardware/) | Per-device notes: USRP, ANTSDR, Octasic, T2K, and the FieldFox analyser used to check and calibrate them |
 | [`docs/frequencies.md`](docs/frequencies.md) | Europe/Cyprus frequency cheat sheet |
 | [`docs/legal.md`](docs/legal.md) | **Read before transmitting** |
 | `captures/` | IQ recordings (git-ignored) |

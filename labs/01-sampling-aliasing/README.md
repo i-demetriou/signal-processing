@@ -18,3 +18,9 @@ The AD9361 (USRP B2xx, ANTSDR) has a configurable analog bandwidth.
 Capture the FM band at 2 MS/s with `--bandwidth 2e6` and again with
 `--bandwidth 56e6`. Compare the spectra edges: strong stations outside the
 sample band fold in when the analog filter is wide open.
+
+## With the FieldFox
+
+Use the FieldFox (SA mode, wide span) to list the strong signals *outside*
+your SDR's sample band. Predict where each will alias in the SDR capture,
+then check your prediction with `--bandwidth 56e6`.

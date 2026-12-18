@@ -38,3 +38,9 @@ inspectrum captures/fm_band.sigmf-data
 
 Look for the DC spike in the centre of the spectrum. Then tune slightly off a
 station ("offset tuning") and shift it back in software, as in step 3.
+
+## With the FieldFox
+
+Put the FieldFox (SA mode) and the SDR on the same antenna in turn ([R1](../../hardware/fieldfox.md#r1-is-my-sdr-seeing-whats-really-there-sa-mode-any-lab-with-a-receiver)).
+The DC spike and any mirrored "image" signals appear only on the SDR. The
+FieldFox shows what is really on the air.

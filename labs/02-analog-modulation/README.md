@@ -32,3 +32,8 @@ ANTSDR in Pluto mode: `--backend iio --args ip:<board-ip>`. Through SoapySDR:
 Tune gqrx/SDR++ to your nearest airport's tower or approach frequency (AM
 mode, 8.33 kHz channels in Europe). Capture 30 s and demodulate with
 `dsp.am_demod` after shifting the channel to 0 Hz and low-pass filtering to ~4 kHz.
+
+## With the FieldFox
+
+- Measure an FM station's channel power (200 kHz) in dBm and calibrate your SDR with `dsp.band_power_dbfs` ([R2](../../hardware/fieldfox.md#r2-calibrate-sdr-receive-level-dbfs--dbm-sa-mode-labs-0002-05-06)).
+- Compare the station's occupied bandwidth on the FieldFox with Carson's rule.

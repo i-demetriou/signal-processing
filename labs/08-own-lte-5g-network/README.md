@@ -71,3 +71,11 @@ per-component user manuals (OsmoBSC, OsmoMSC, OsmoHLR) on `downloads.osmocom.org
 - [ ] Draw the LTE attach ladder diagram from your own pcaps (UE ↔ eNB ↔ MME ↔ HSS).
 - [ ] Change the cell bandwidth (6 → 25 → 50 PRB) and observe CPU load and throughput (`iperf3` through the UE namespace).
 - [ ] Point lab 06's PSS detector at your own eNB's ZMQ IQ stream and verify the configured PCI.
+
+## With the FieldFox
+
+Before connecting a UE to a cabled or shielded setup, measure your eNB/gNB
+(or the T2K small cell) output through an attenuator: channel power,
+occupied bandwidth, spurs ([R4](../../hardware/fieldfox.md#r4-check-what-your-sdr-transmits-sa-mode-labs-03-and-08-before-any-real-use)).
+Check the loss of every cable and attenuator in the RF path ([R3](../../hardware/fieldfox.md#r3-measure-the-loss-of-cables-and-attenuators-source--sa-or-na-s21)),
+so you know the power that actually reaches the UE.

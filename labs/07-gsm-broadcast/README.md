@@ -44,3 +44,10 @@ Look for *System Information Type 3*: MCC/MNC (Cyprus is 280), LAC, Cell ID.
 - [ ] Record 1 s of IQ at 1 MS/s on a carrier (`sdrlab capture`) and find the FCCH in Python: it's a pure tone at +67.7 kHz (1625/24 kHz) that repeats every 10 TDMA frames (≈ 46 ms).
 - [ ] Use the FCCH tone to estimate your SDR's frequency error in ppm. A USRP B210 without GPSDO is typically within a few ppm.
 - [ ] Map every logical channel you see in Wireshark onto the 51-multiframe.
+
+## With the FieldFox
+
+In SA mode, scan 935–960 MHz. BCCH carriers transmit continuously at
+constant power, so they stand out from traffic carriers. Switch to zero
+span on one carrier to see the TDMA bursts (577 µs timeslots). Cross-check
+the carriers you find with `grgsm_scanner` ([R6](../../hardware/fieldfox.md#r6-look-at-real-cellular-carriers-sa-mode-ltenr-option-if-installed-labs-0607)).

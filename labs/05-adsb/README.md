@@ -35,3 +35,10 @@ on a window sill should show aircraft.
 - [ ] Implement CPR position decoding from an even/odd frame pair and plot positions on a map.
 - [ ] Use the CRC to correct single-bit errors. How many more frames do you recover?
 - [ ] Measure how the decode rate changes with RX gain. Find where the front end starts to saturate.
+
+## With the FieldFox
+
+Tune the 1090 MHz antenna for low VSWR in cable & antenna or VNA mode
+([R5](../../hardware/fieldfox.md#r5-tune-and-verify-an-antenna-cat-or-na-mode-lab-05-and-ham-bands)).
+Count decoded frames per minute before and after. With the R2 calibration
+offset, report burst levels in dBm.

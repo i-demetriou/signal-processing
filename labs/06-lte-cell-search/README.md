@@ -48,3 +48,10 @@ should match what `cell_search` reports (`cell_id % 3`).
 - [ ] Compute the cell ID and compare with srsRAN `cell_search`.
 - [ ] Stretch: extract the PBCH resource elements and decode the MIB (bandwidth, SFN), checking against srsRAN `pdsch_ue` output.
 - [ ] 5G NR: the SSB uses PSS/SSS m-sequences of length 127 (TS 38.211 §7.4.2). Adapt `lte.py` for an n78 cell. Note: NR SSB is not necessarily at carrier centre (GSCN raster).
+
+## With the FieldFox
+
+Find carriers and measure their channel power and bandwidth in SA mode.
+Then use our N9915C's over-the-air LTE (options 370/371) or 5G NR (378)
+mode on the same carrier. The PCI it decodes should satisfy
+`PCI mod 3 == N_ID_2` from your detector ([R6](../../hardware/fieldfox.md#r6-look-at-real-cellular-carriers-sa-mode-ltenr-option-if-installed-labs-0607)).
