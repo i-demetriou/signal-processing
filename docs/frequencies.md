@@ -15,6 +15,8 @@ edges below are the common European allocations.
 | Marine AIS | 161.975 / 162.025 MHz | GMSK 9600 bps | |
 | ADS-B / Mode S | 1090 MHz | PPM, 1 Mbps; 2 MS/s capture | 05 |
 | GPS L1 C/A | 1575.42 MHz | needs active antenna + bias-T; signals below noise floor | |
+| SRD / ISM 433 | 433.05–434.79 MHz (433.92 centre) | OOK/FSK remotes, sensors; Flipper Zero TX | 09 |
+| SRD 868 | 863–870 MHz (sub-bands) | LoRa, sensors, alarms; duty-cycle limited | 09 |
 
 ## Amateur bands (licence needed to transmit)
 

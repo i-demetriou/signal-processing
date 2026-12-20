@@ -51,6 +51,7 @@ frame), channel coding basics (convolutional, CRC, LDPC/polar overview).
 
 - Labs: [03 Digital modulation](../labs/03-digital-modulation/), cabled TX/RX loopback in GNU Radio
 - FieldFox: measure cable/attenuator loss (R3), then your QPSK transmitter's power, occupied bandwidth, spurs and ACPR (R4)
+- Lab: [09 Sub-GHz OOK/FSK with a Flipper Zero](../labs/09-subghz-flipper/): your first over-the-air decode of a transmitter you control. Python writes the code, the Flipper sends it at 433.92 MHz, the SDR decodes it, the FieldFox measures it ([`hardware/flipper.md`](../hardware/flipper.md))
 - Course: **MIT 6.02 *Introduction to EECS II: Digital Communication Systems*** (OCW), then **MIT 6.450 *Principles of Digital Communications I*** (Gallager)
 - Watch: **Iain Explains Signals, Systems, and Digital Comms** (YouTube): short, clear explanations of exactly these topics
 - Read: PySDR "Synchronization", "Pulse Shaping"; Johnson, Sethares & Klein, *Software Receiver Design*; Proakis & Salehi, *Digital Communications* (reference)

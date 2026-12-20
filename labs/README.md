@@ -16,6 +16,7 @@ it top to bottom with `make lab L=NN`, or cell by cell in VS Code / Jupyter
 | 06 | [LTE cell search (PSS)](06-lte-cell-search/) | ✅ | find real eNodeBs | carrier power, PCI |
 | 07 | [GSM broadcast](07-gsm-broadcast/) | (guide) | gr-gsm + Wireshark | find BCCH carriers |
 | 08 | [Own 2G/LTE/5G network](08-own-lte-5g-network/) | (guide, ZMQ) | srsRAN / OAI / Osmocom + Open5GS | cell output, path loss |
+| 09 | [Sub-GHz OOK/FSK with a Flipper Zero](09-subghz-flipper/) (after 03) | ✅ | Flipper TX → SDR decode | spectrogram, FSK tones, time gating |
 
 FieldFox recipes (R1–R6) are in [`hardware/fieldfox.md`](../hardware/fieldfox.md).
 

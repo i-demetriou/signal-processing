@@ -38,9 +38,9 @@ uv sync --extra iio    # pyadi-iio for Pluto-mode ANTSDR
 | Path | What |
 |---|---|
 | [`docs/roadmap.md`](docs/roadmap.md) | **Study plan** (phases, weeks) and resources: books, sites, YouTube, MIT OCW |
-| [`labs/`](labs/) | Numbered labs 00–08: IQ → filters → AM/FM → QPSK → OFDM → ADS-B → LTE → GSM → own network |
-| [`src/sdrlab/`](src/sdrlab/) | Small DSP library used by the labs (signals, dsp, iqfile/SigMF, adsb, lte, radio backends) |
-| [`hardware/`](hardware/) | Per-device notes: USRP, ANTSDR, Octasic, T2K, and the FieldFox analyser used to check and calibrate them |
+| [`labs/`](labs/) | Numbered labs 00–09: IQ → filters → AM/FM → QPSK → OFDM → ADS-B → LTE → GSM → own network, plus sub-GHz OOK/FSK with a Flipper Zero |
+| [`src/sdrlab/`](src/sdrlab/) | Small DSP library used by the labs (signals, dsp, iqfile/SigMF, adsb, lte, ook/Flipper .sub, radio backends) |
+| [`hardware/`](hardware/) | Per-device notes: USRP, ANTSDR, Octasic, T2K, the Flipper Zero (sub-GHz test transmitter), and the FieldFox analyser used to check and calibrate them |
 | [`docs/frequencies.md`](docs/frequencies.md) | Europe/Cyprus frequency cheat sheet |
 | [`docs/legal.md`](docs/legal.md) | **Read before transmitting** |
 | `captures/` | IQ recordings (git-ignored) |
